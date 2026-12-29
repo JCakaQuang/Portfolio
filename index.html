@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hồ sơ cá nhân - Nguyễn Văn Quang</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      color: #222;
+      background-color: #fff;
+    }
+    header, nav, section, footer {
+      margin-bottom: 24px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 16px;
+    }
+    img {
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+    form div {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nguyễn Văn Quang</h1>
+    <p>Sinh viên Công nghệ thông tin | Lập trình viên Full-stack</p>
+  </header>
+
+  <nav aria-label="Điều hướng chính">
+    <ul>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#ky-nang">Kỹ năng</a></li>
+      <li><a href="#du-an">Dự án</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="gioi-thieu">
+      <h2>Giới thiệu</h2>
+      <img src="avatar.jpg" alt="Ảnh chân dung Nguyễn Văn Quang" width="150" height="150">
+      <p>
+        Xin chào, tôi là Nguyễn Văn Quang, sinh viên ngành Công nghệ thông tin tại Đại học Phenikaa.
+        Tôi tập trung phát triển ứng dụng web full-stack, ứng dụng di động và phân tích dữ liệu.
+      </p>
+    </section>
+
+    <section id="ky-nang">
+      <h2>Kỹ năng</h2>
+      <ul>
+        <li>Frontend: HTML, CSS, TypeScript, React, Next.js</li>
+        <li>Backend: NestJS, Node.js, MongoDB, Redis</li>
+        <li>Mobile &amp; Data: Flutter, Python (Pandas, Scikit-learn)</li>
+        <li>Công cụ: Git, GitHub, Docker</li>
+      </ul>
+    </section>
+
+    <section id="du-an">
+      <h2>Dự án tiêu biểu</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tên dự án</th>
+            <th>Công nghệ</th>
+            <th>Mô tả</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>FastMeal</td>
+            <td>Next.js, NestJS, MongoDB</td>
+            <td>Ứng dụng web đặt đồ ăn nhanh có phân quyền và chat hỗ trợ thời gian thực.</td>
+          </tr>
+          <tr>
+            <td>Tick-Ticket</td>
+            <td>Next.js, NestJS, Redis</td>
+            <td>Nền tảng đặt vé sự kiện trực tuyến.</td>
+          </tr>
+          <tr>
+            <td>Vital Fitness</td>
+            <td>Flutter, Firebase</td>
+            <td>Ứng dụng di động theo dõi luyện tập GPS và đặt lịch tư vấn sức khỏe.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="ho-ten">Họ và tên:</label>
+          <input type="text" id="ho-ten" name="ho-ten" required>
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="noi-dung">Nội dung tin nhắn:</label>
+          <textarea id="noi-dung" name="noi-dung" rows="4" required></textarea>
+        </div>
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nguyễn Văn Quang. Xem thêm tại <a href="https://github.com/JCakaQuang" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+  </footer>
+
+</body>
+</html>
